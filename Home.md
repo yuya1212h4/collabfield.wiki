@@ -1,1 +1,4 @@
-Welcome to the collabfield wiki!
+# 3-2 ヘルパー
+
+Railsのビューにロジックを置く場所ではない
+→app/helpersの中にロジックを切り出す
